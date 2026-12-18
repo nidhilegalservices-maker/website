@@ -1,0 +1,360 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore family law topics, Indian statutes, legal notice and documentation services, and frequently asked questions from Nidhi Legal Services.">
+  <title>Nidhi Legal Services</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #202a2c;
+      --muted: #4e5e5d;
+      --accent: #23554e;
+      --line: #d5dedb;
+      --surface: #f2f6f4;
+      --width: 67rem;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    body { min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; margin: 0; color: var(--ink); background: #fff; font: 1rem/1.65 system-ui, sans-serif; }
+    a { color: var(--accent); text-underline-offset: .2em; }
+    a:hover { text-decoration-thickness: .15em; }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+    .wrap { width: min(var(--width), calc(100% - 3rem)); margin-inline: auto; }
+    .skip { position: absolute; top: .5rem; left: .5rem; background: white; padding: .6rem; transform: translateY(-160%); z-index: 2; }
+    .skip:focus { transform: translateY(0); z-index: 6; }
+    html { scroll-padding-top: 6rem; }
+    header { position: sticky; top: 0; z-index: 5; background: #f6efe2; border-bottom: 1px solid #d6c7af; }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: .2rem 1.5rem; padding-block: .55rem; }
+    .brand { font: 700 1.3rem Georgia, serif; color: var(--ink); text-decoration: none; }
+    .site-nav { display: flex; align-items: center; gap: .25rem; }
+    .nav-control { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .1rem; min-width: 4.1rem; min-height: 3.25rem; padding: .2rem .45rem; border-radius: .3rem; color: #354536; text-decoration: none; font-size: .875rem; font-weight: 650; line-height: 1.2; }
+    .nav-icon { font: normal 1.35rem/1 system-ui, sans-serif; }
+    .nav-control:hover, .nav-control[aria-current], .nav-menu[open] > summary { background: #e3d9c7; }
+    .nav-menu { position: relative; border: 0; }
+    .nav-menu > summary { list-style: none; }
+    .nav-menu > summary::-webkit-details-marker { display: none; }
+    .nav-menu ul { position: absolute; top: 100%; right: 0; width: min(13.5rem, calc(100vw - 2rem)); margin: .5rem 0 0; padding: .35rem; list-style: none; background: #f6efe2; border: 1px solid #d6c7af; border-radius: .4rem; box-shadow: 0 .45rem 1.2rem #36271924; }
+    .nav-menu li a { display: block; padding: .65rem .85rem; border-radius: .25rem; color: #354536; text-decoration: none; }
+    .nav-menu li a:hover, .nav-menu li a[aria-current] { background: #e3d9c7; }
+    main { display: flex; flex: 1; flex-direction: column; }
+    body { background: #eee5d5; }
+    header { background: #f6efe2; border-color: #d6c7af; }
+    .home {
+      display: grid;
+      place-items: center;
+      background: #eee5d5;
+      padding: clamp(1.25rem, 5vw, 4rem) clamp(.75rem, 4vw, 3rem);
+      min-height: clamp(20rem, 68svh, 48rem);
+    }
+    #court-model { display: block; width: min(100%, 65rem); aspect-ratio: 1000 / 580; }
+    .topics li span { display: block; color: var(--muted); font-weight: 400; margin-top: .2rem; }
+    .book:hover .book-link { text-decoration: underline; }
+    .book h1 { font-size: clamp(1.85rem, 5vw, 2.4rem); }
+    .book-link { font-size: .94rem; }
+    h1, h2, h3 { font-family: Georgia, serif; line-height: 1.15; margin: 0; }
+    h2 { font-size: clamp(1.85rem, 4vw, 2.65rem); letter-spacing: -.025em; }
+    h3 { font-size: 1.25rem; }
+    p { margin: 0; }
+    .section { display: block; background: #f3ebdd; padding-block: clamp(2.35rem, 5.5vw, 4rem); border-bottom: 1px solid var(--line); scroll-margin-top: 1rem; }
+    .section-inner { display: grid; grid-template-columns: minmax(0, 1fr); justify-items: center; width: min(calc(100% - 2rem), 42rem); gap: 1.65rem; text-align: center; }
+    .section-inner > :nth-child(2) { width: 100%; }
+    .section .topics, .section .statutes { grid-template-columns: minmax(0, 1fr); }
+    .section .topics li, .section .statutes li { padding-block: 1rem; border-color: #d9cdb8; }
+    .section details p { margin: 0 auto 1rem; }
+    .intro { color: var(--muted); margin-bottom: 1.15rem; }
+    .topics, .statutes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.65rem; padding: 0; margin: 0; list-style: none; }
+    .topics li, .statutes li { border-top: 1px solid var(--line); padding-block: .7rem; }
+    .topics li { font-weight: 600; }
+    .statutes a { display: inline-block; }
+    .law-group + .law-group { margin-top: 1.4rem; }
+    .law-group h3 { margin-bottom: .65rem; }
+    details { border-top: 1px solid var(--line); }
+    details:last-child { border-bottom: 1px solid var(--line); }
+    summary { cursor: pointer; font-weight: 650; padding: .75rem 1.2rem .75rem 0; }
+    details p { margin: 0 0 1rem 1rem; max-width: 40rem; color: var(--muted); }
+    #contact { background: #eee5d5; }
+    footer { display: block; padding-block: 1.4rem; color: var(--muted); font-size: .94rem; }
+    .footer-inner { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .6rem 2rem; }
+    @media (max-width: 48rem) {
+      .section-inner { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 29rem) {
+      .wrap { width: calc(100% - 2rem); }
+      .topics, .statutes { grid-template-columns: 1fr; }
+      html { scroll-padding-top: 8rem; }
+      .header-inner { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div id="top"></div>
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">Nidhi Legal Services</a>
+      <nav class="site-nav" aria-label="Main navigation">
+        <a class="nav-control" href="#top"><span class="nav-icon" aria-hidden="true">⌂</span>Home</a>
+        <details class="nav-menu">
+          <summary class="nav-control"><span class="nav-icon" aria-hidden="true">☰</span>Services</summary>
+          <ul>
+            <li><a href="#legal-advice">Legal Advice</a></li>
+            <li><a href="#laws">Laws</a></li>
+            <li><a href="#notices">Legal Notices</a></li>
+            <li><a href="#documentation">Documentation</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </details>
+        <a class="nav-control" href="#contact"><span class="nav-icon" aria-hidden="true">✉</span>Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <div class="home">
+      <canvas id="court-model" role="img" aria-label="Straight-on, standing-eye-level view of an Indian High Court miniature with sandstone steps, ivory columns, and a domed roof."></canvas>
+    </div>
+
+    <section id="legal-advice" class="section" aria-labelledby="advice-title">
+      <div class="wrap section-inner">
+        <h2 id="advice-title">Legal Advice</h2>
+        <ul class="topics">
+          <li>Family matters<span>Questions about family relationships and responsibilities.</span></li>
+          <li>Child custody<span>Parenting arrangements, visitation, and guardianship questions.</span></li>
+          <li>Matrimonial disputes<span>Disagreements between spouses, including separation and settlement.</span></li>
+          <li>Domestic violence<span>Questions about protection and available legal support.</span></li>
+          <li>Maintenance<span>Financial support for a spouse or child.</span></li>
+          <li>Divorce<span>Questions about mutual-consent and contested divorce.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="laws" class="section" aria-labelledby="laws-title">
+      <div class="wrap section-inner">
+        <h2 id="laws-title">Laws</h2>
+        <div>
+          <p class="intro">Read the official texts on India Code. These Acts cover criminal law, court procedure, evidence, and family law. <a href="https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf">Read the Constitution of India (PDF)</a>.</p>
+          <div class="law-group">
+            <h3>Criminal law, procedure, and evidence</h3>
+            <ul class="statutes">
+              <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/20062?col=123456789%2F1362&amp;view_type=search">Bharatiya Nyaya Sanhita, 2023 (BNS)</a></li>
+              <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/20099?view_type=browse">Bharatiya Nagarik Suraksha Sanhita, 2023 (BNSS)</a></li>
+              <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/20063?col=123456789%2F1362&amp;view_type=search">Bharatiya Sakshya Adhiniyam, 2023 (BSA)</a></li>
+            </ul>
+          </div>
+          <div class="law-group">
+            <h3>Family law</h3>
+            <ul class="statutes">
+              <li><a href="https://www.indiacode.nic.in/bitstream/123456789/1560/1/A1955-25Eng.pdf">Hindu Marriage Act, 1955</a></li>
+              <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/1713?view_type=browse">Hindu Succession Act, 1956</a></li>
+              <li><a href="https://www.indiacode.nic.in/bitstream/123456789/1649/1/195632.pdf">Hindu Minority and Guardianship Act, 1956</a></li>
+              <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/1638?view_type=browse">Hindu Adoptions and Maintenance Act, 1956</a></li>
+              <li><a href="https://www.indiacode.nic.in/indiacode/handle/123456789/1844?view_type=browse">Family Courts Act, 1984</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notices" class="section" aria-labelledby="notices-title">
+      <div class="wrap section-inner">
+        <h2 id="notices-title">Legal Notices</h2>
+        <div>
+          <p class="intro">Drafting and reviewing legal notices and replies where appropriate.</p>
+          <ul class="topics">
+            <li>Family matters<span>Drafts and replies concerning family disagreements.</span></li>
+            <li>Matrimonial disputes<span>Correspondence about separation or proposed settlement terms.</span></li>
+            <li>Domestic violence<span>Review of proposed communications with attention to safety.</span></li>
+            <li>Sexual harassment<span>Review of relevant correspondence and potential next steps.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="documentation" class="section" aria-labelledby="documentation-title">
+      <div class="wrap section-inner">
+        <h2 id="documentation-title">Documentation</h2>
+        <div>
+          <p class="intro">Help preparing drafts and organizing supporting records for legal matters.</p>
+          <ul class="topics">
+            <li>Family matters<span>Organizing case papers and supporting records.</span></li>
+            <li>Matrimonial disputes<span>Preparing draft agreements and organizing relevant documents.</span></li>
+            <li>Domestic violence<span>Organizing incident timelines and supporting records.</span></li>
+            <li>Sexual harassment<span>Preparing a summary and organizing relevant communications.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="wrap section-inner">
+        <h2 id="faq-title">FAQ</h2>
+        <div>
+          <details>
+            <summary>What can I prepare for an initial consultation?</summary>
+            <p>A short timeline, any relevant notices or orders, and the questions you want to discuss can help you explain the matter.</p>
+          </details>
+          <details>
+            <summary>Can I ask about a legal notice I’ve received?</summary>
+            <p>Yes. Legal Notices covers both drafting notices and reviewing replies. Have a copy of the notice and its date of receipt available for the discussion.</p>
+          </details>
+          <details>
+            <summary>Can I ask for help organizing documents?</summary>
+            <p>Yes. The <a href="#documentation">Documentation section</a> describes the kinds of drafts and supporting records covered.</p>
+          </details>
+          <details>
+            <summary>Where can I read the full text of an Act?</summary>
+            <p>Each title in the <a href="#laws">Laws section</a> opens the official text or its entry on India Code.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="wrap section-inner">
+        <h2 id="contact-title">Contact</h2>
+        <div>
+          <p>Business contact details for general enquiries will be posted here.</p>
+          <!-- Add the confirmed business email, phone number, or office address here. -->
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="wrap footer-inner">
+      <p>Nidhi Legal Services · General legal information</p>
+      <a href="#top">Back to home</a>
+    </div>
+  </footer>
+  <script>
+    const menu = document.querySelector(".nav-menu");
+    function closeMenu() { menu.open = false; }
+    function updateNavigation() {
+      const destination = location.hash || "#top";
+      for (const link of document.querySelectorAll(".site-nav a")) {
+        if (link.hash === destination) link.setAttribute("aria-current", "location");
+        else link.removeAttribute("aria-current");
+      }
+      closeMenu();
+    }
+    document.querySelector(".site-nav").addEventListener("click", (event) => {
+      if (event.target.closest("a")) closeMenu();
+    });
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && menu.open) {
+        closeMenu();
+        menu.querySelector("summary").focus();
+      }
+    });
+    window.addEventListener("hashchange", updateNavigation);
+    updateNavigation();
+
+    const canvas = document.querySelector("#court-model");
+    const ctx = canvas.getContext("2d");
+    const faces = [];
+    const ivory = ["#e8d4ad", "#c3a477", "#fff0cf"];
+    const stone = ["#cdab7e", "#aa835b", "#ebcda0"];
+    const recess = ["#927456", "#745943", "#b3936b"];
+    const eyeHeight = 24;
+    const project = ([x, y, z]) => {
+      const scale = 640 / (300 + y);
+      return [500 + x * scale, 376 + (eyeHeight - z) * scale];
+    };
+
+    function face(points, color) {
+      const depth = points.reduce((sum, [x, y, z]) => sum + y, 0) / points.length;
+      faces.push({points, color, depth});
+    }
+
+    function box(x, y, z, w, d, h, colors) {
+      const [X, Y, Z] = [x+w, y+d, z+h];
+      face([[x,y,z],[X,y,z],[X,y,Z],[x,y,Z]], colors[0]);
+      if (X < 0) face([[X,y,z],[X,Y,z],[X,Y,Z],[X,y,Z]], colors[1]);
+      if (x > 0) face([[x,y,z],[x,Y,z],[x,Y,Z],[x,y,Z]], colors[1]);
+      if (Z < eyeHeight) face([[x,y,Z],[X,y,Z],[X,Y,Z],[x,Y,Z]], colors[2]);
+      if (z > eyeHeight) face([[x,y,z],[X,y,z],[X,Y,z],[x,Y,z]], colors[1]);
+    }
+
+    function dome(cx, cy, z, radius, height) {
+      const radii = [1, .95, .72, .38, .07];
+      const heights = [0, .31, .66, .9, 1];
+      const ring = (level, i) => {
+        const angle = (i + .5) * Math.PI / 6;
+        return [cx + radius*radii[level]*Math.cos(angle), cy + radius*radii[level]*Math.sin(angle), z + height*heights[level]];
+      };
+      const colors = ["#e7c99b", "#d8b685", "#b99165", "#f1d8af", "#f6e2be"];
+      for (let r = 0; r < radii.length - 1; r++) {
+        for (let i = 0; i < 12; i++) {
+          const angle = (i+1)*Math.PI/6;
+          if (Math.sin(angle) > 0) continue;
+          face([ring(r,i),ring(r,i+1),ring(r+1,i+1),ring(r+1,i)], colors[Math.floor((i+12-3)%12*5/12)]);
+        }
+      }
+    }
+
+    // Stepped plinth, wings and central entrance.
+    box(-145,-45,0,290,108,5,stone);
+    box(-139,-40,5,278,98,5,ivory);
+    box(-132,-33,10,264,85,5,stone);
+    for (const x of [-124,42]) {
+      box(x,-21,15,82,68,41,ivory);
+      box(x-2,-23,56,86,72,5,stone);
+      box(x,-21,61,82,68,4,ivory);
+      for (let i=0;i<5;i++) {
+        const col = x+7+i*15;
+        box(col,-22,27,8,1,18,recess);
+        box(col-1,-23,25,10,2,2,stone);
+      }
+      box(x+28,1,65,26,25,7,stone);
+      dome(x+41,13,72,12,13);
+    }
+
+    box(-44,-24,15,88,73,62,ivory);
+    box(-46,-26,77,92,77,6,stone);
+    box(-39,-20,83,78,66,5,ivory);
+    box(-23,-3,88,46,43,8,stone);
+    dome(0,18,96,24,28);
+    box(-1,17,124,2,2,8,stone);
+    box(-34,-31,15,68,1,42,recess);
+    box(-37,-37,57,74,13,6,stone);
+    box(-39,-39,63,78,16,4,ivory);
+    for (const x of [-34,-22,-10,8,20,32]) {
+      box(x,-39,21,4,7,36,ivory);
+      box(x-1,-40,19,6,9,3,stone);
+      box(x-1,-40,54,6,9,3,stone);
+    }
+    for (let step=0;step<3;step++) box(-35,-53+step*4,10+step*3,70,13,3,ivory);
+
+    function polygon(points, color) {
+      ctx.beginPath();
+      points.forEach((point, i) => i ? ctx.lineTo(...project(point)) : ctx.moveTo(...project(point)));
+      ctx.closePath();
+      ctx.fillStyle = color;
+      ctx.fill();
+    }
+
+    function drawCourt() {
+      const scale = Math.min(window.devicePixelRatio || 1, 3);
+      canvas.width = Math.round(canvas.clientWidth * scale);
+      canvas.height = Math.round(canvas.clientHeight * scale);
+      if (!canvas.width || !canvas.height) return;
+      ctx.setTransform(canvas.width / 1000, 0, 0, canvas.height / 580, 0, 0);
+      ctx.save();
+      ctx.translate(525, 432);
+      ctx.rotate(-.04);
+      ctx.scale(1,.12);
+      const shadow = ctx.createRadialGradient(0,0,48,0,0,427);
+      shadow.addColorStop(0,"#65492870");
+      shadow.addColorStop(.65,"#65492842");
+      shadow.addColorStop(1,"#65492800");
+      ctx.fillStyle = shadow;
+      ctx.fillRect(-430,-430,860,860);
+      ctx.restore();
+      for (const {points,color} of faces) polygon(points,color);
+    }
+
+    faces.sort((a,b) => b.depth-a.depth);
+    new ResizeObserver(drawCourt).observe(canvas);
+    drawCourt();
+  </script>
+</body>
+</html>
