@@ -36,6 +36,8 @@
     .nav-menu > summary::-webkit-details-marker { display: none; }
     .nav-menu ul { position: absolute; top: 100%; right: 0; width: min(13.5rem, calc(100vw - 2rem)); margin: .5rem 0 0; padding: .35rem; list-style: none; background: #f6efe2; border: 1px solid #d6c7af; border-radius: .4rem; box-shadow: 0 .45rem 1.2rem #36271924; }
     .nav-menu li a { display: block; padding: .65rem .85rem; border-radius: .25rem; color: #354536; text-decoration: none; }
+    .nav-menu li.helpline { display: flex; align-items: center; gap: .25rem; min-height: 2.5rem; padding: .65rem .85rem; white-space: nowrap; }
+    .nav-menu li.helpline a { display: inline; padding: 0; }
     .nav-menu li a:hover, .nav-menu li a[aria-current] { background: #e3d9c7; }
     main { display: flex; flex: 1; flex-direction: column; }
     body { background: #eee5d5; }
@@ -102,7 +104,7 @@
             <li><a href="#laws">Laws</a></li>
             <li><a href="#notices">Legal Notices</a></li>
             <li><a href="#documentation">Documentation</a></li>
-            <li><strong>Women Helpline:</strong> <a href="tel:181">181</a></li>
+            <li class="helpline"><strong>Women Helpline:</strong> <a href="tel:181">181</a></li>
             <li><a href="#faq">FAQ</a></li>
           </ul>
         </details>
@@ -164,7 +166,7 @@
           <ul class="topics">
             <li>Family matters<span>Drafts and replies concerning family disagreements.</span></li>
             <li>Matrimonial disputes<span>Correspondence about separation or proposed settlement terms.</span></li>
-            <li>Domestic violence<span>Review of proposed communications with attention to safety. <strong>Women Helpline:</strong> <a href="tel:181">181</a></span></li>
+            <li>Domestic violence<span>Review of proposed communications with attention to safety.</span></li>
             <li>Sexual harassment<span>Review of relevant correspondence and potential next steps.</span></li>
           </ul>
         </div>
@@ -215,7 +217,6 @@
         <h2 id="contact-title">Contact</h2>
         <div>
           <p><a href="tel:+919376582647">93765 82647</a></p>
-          <p><strong>Women Helpline:</strong> <a href="tel:181">181</a></p>
         </div>
       </div>
     </section>
